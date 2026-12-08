@@ -4,7 +4,7 @@
 
 **المستوى:** متقدم 🟠 &nbsp;|&nbsp; **الوقت المتوقع:** 40–60 دقيقة &nbsp;|&nbsp; 
 
-![شكل الشبكة](topology.png)
+![شكل الشبكة](topology2.png)
 
 ## السيناريو
 مكتب محاسبة يحتاج شبكة لموظفيه باستخدام النطاق **192.168.10.0**.
@@ -50,7 +50,7 @@
 
 **Level:** Advanced 🟠 &nbsp;|&nbsp; **Estimated time:** 40–60 minutes &nbsp;|&nbsp; 
 
-![Topology](topology.png)
+![Topology](topology2.png)
 
 ## Scenario
 An accounting office needs a network for its staff using the address range **192.168.10.0**.
