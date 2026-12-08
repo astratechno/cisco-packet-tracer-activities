@@ -13,7 +13,7 @@
 
 | # | النشاط | المستوى | الحالة |
 |---|---|---|---|
-| 1 | [شبكة مقهى صغير](./Activity1-M1-Cafe.pka) | سهل | ✅ جاهز |
+| 1 | [شبكة مقهى صغير](Module-01/Module-01/Activity-1-Cafe/Activity1-M1-Cafe.pka) | سهل | ✅ جاهز |
 | 2 | شبكة مكتب صغير | متقدم | 🔜 قريباً |
 | 3 | المقهى لا يعمل! | Troubleshooting – سهل | 🔜 قريباً |
 | 4 | المكتب معطّل | Troubleshooting – صعب | 🔜 قريباً |
@@ -40,7 +40,7 @@
 
 | # | Activity | Level | Status |
 |---|---|---|---|
-| 1 | [Small Café Network](./Activity1-M1-Cafe.pka) | Easy | ✅ Ready |
+| 1 | [Small Café Network](Module-01/Module-01/Activity-1-Cafe/Activity1-M1-Cafe.pka) | Easy | ✅ Ready |
 | 2 | Small Office Network | Advanced | 🔜 Coming soon |
 | 3 | The Café Is Not Working! | Troubleshooting – Easy | 🔜 Coming soon |
 | 4 | The Office Is Down | Troubleshooting – Hard | 🔜 Coming soon |
