@@ -4,7 +4,7 @@
 
 **المستوى:** سهل 🟢 &nbsp;|&nbsp; **الوقت المتوقع:** 20–30 دقيقة &nbsp;|&nbsp; **التقييم:** 18 نقطة
 
-![شكل الشبكة](topology.png)
+![شكل الشبكة](topology1.png)
 
 ## السيناريو
 مقهى جديد يحتاج شبكة بسيطة فيها:
@@ -53,7 +53,7 @@
 
 **Level:** Easy 🟢 &nbsp;|&nbsp; **Estimated time:** 20–30 minutes &nbsp;|&nbsp; **Grading:** 18 points
 
-![Topology](topology.png)
+![Topology](topology1.png)
 
 ## Scenario
 A new café needs a simple network with:
