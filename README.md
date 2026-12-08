@@ -21,7 +21,7 @@
 
 | الموديول | الموضوع | الأنشطة |
 |---|---|---|
-| [Module 01](./Module-01) | بناء شبكة بسيطة | 1 من 4 جاهز |
+| [Module 01](./Module-01) | بناء شبكة بسيطة | 2 من 4 جاهز |
 
 ## طريقة الاستخدام
 1. ثبّت **Cisco Packet Tracer 9.0.1** أو أحدث (مجاني من [Cisco Networking Academy](https://www.netacad.com)).
@@ -58,7 +58,7 @@ Every activity includes clear step-by-step instructions, so no previous course i
 
 | Module | Topic | Activities |
 |---|---|---|
-| [Module 01](./Module-01) | Build a Simple Network | 1 of 4 ready |
+| [Module 01](./Module-01) | Build a Simple Network | 2 of 4 ready |
 
 ## How to Use
 1. Install **Cisco Packet Tracer 9.0.1** or newer (free from [Cisco Networking Academy](https://www.netacad.com)).
