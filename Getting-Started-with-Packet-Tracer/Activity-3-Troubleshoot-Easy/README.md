@@ -25,7 +25,7 @@
 يُنصح بحل [النشاط 1](../Activity-1-Cafe) أولاً، لأنك ستعمل على نفس شبكة المقهى.
 
 ## ابدأ الآن
-1. حمّل الملف: [`Activity3-M1-Troubleshoot-Cafe.pka`](./Activity3-M1-Troubleshoot-Cafe.pka)
+1. حمّل الملف: [`Activity3-Troubleshoot-Cafe.pka`](./Activity3-Troubleshoot-Cafe.pka)
 2. افتحه في **Packet Tracer 9.0.1** أو أحدث.
 3. اتبع التعليمات في نافذة النشاط.
 
@@ -61,7 +61,7 @@ Each part has **two hidden hints**. Try on your own first, then open **Hint 1**.
 It is recommended to complete [Activity 1](../Activity-1-Cafe) first, since you will work on the same café network.
 
 ## Get Started
-1. Download the file: [`Activity3-M1-Troubleshoot-Cafe.pka`](./Activity3-M1-Troubleshoot-Cafe.pka)
+1. Download the file: [`Activity3-Troubleshoot-Cafe.pka`](./Activity3-Troubleshoot-Cafe.pka)
 2. Open it in **Packet Tracer 9.0.1** or newer.
 3. Follow the instructions in the activity window.
 
