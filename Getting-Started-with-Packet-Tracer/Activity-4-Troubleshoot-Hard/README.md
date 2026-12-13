@@ -23,7 +23,7 @@
 يُنصح بحل [النشاط 2](../Activity-2-Office) و[النشاط 3](../Activity-3-Troubleshoot-Easy) أولاً.
 
 ## ابدأ الآن
-1. حمّل الملف: [`Activity4-Troubleshoot-Office.pka`](./Activity4-Troubleshoot-Office.pka)
+1. حمّل الملف: [`Activity4-Troubleshoot-Offic.pka`](./Activity4-Troubleshoot-Offic.pka)
 2. افتحه في **Packet Tracer 9.0.1** أو أحدث.
 3. اتبع التعليمات في نافذة النشاط.
 
@@ -56,7 +56,7 @@ Each ticket has **two hidden hints**. Try on your own first.
 It is recommended to complete [Activity 2](../Activity-2-Office) and [Activity 3](../Activity-3-Troubleshoot-Easy) first.
 
 ## Get Started
-1. Download the file: [`Activity4-Troubleshoot-Office.pka`](./Activity4-Troubleshoot-Office.pka)
+1. Download the file: [`Activity4-Troubleshoot-Offic.pka`](./Activity4-Troubleshoot-Offic.pka)
 2. Open it in **Packet Tracer 9.0.1** or newer.
 3. Follow the instructions in the activity window.
 
