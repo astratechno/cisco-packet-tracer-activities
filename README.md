@@ -30,7 +30,7 @@
 
 ## 🚀 ابدأ في 3 خطوات
 1. ثبّت **Packet Tracer** مجاناً من [Cisco Networking Academy](https://www.netacad.com).
-2. افتح [مجلد الأساسيات](./Getting-Started-with-Packet-Tracer) وحمّل ملف `.pka`.
+2. افتح المجلدات وحمّل ملف `.pka`.
 3. افتحه واتبع التعليمات، واضغط **Check Results** لمعرفة تقدمك.
 
 ## 📚 المحتوى
@@ -59,7 +59,7 @@ After finishing Cisco's **Getting Started with Packet Tracer** course, I wanted 
 
 ## 🚀 Start in 3 steps
 1. Install **Packet Tracer** for free from [Cisco Networking Academy](https://www.netacad.com).
-2. Open the [Fundamentals folder](./Getting-Started-with-Packet-Tracer) and download a `.pka` file.
+2. Open the folders and download a `.pka` file.
 3. Open it, follow the instructions, and click **Check Results** to see your progress.
 
 ## 📚 Contents
