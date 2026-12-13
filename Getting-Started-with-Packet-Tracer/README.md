@@ -10,7 +10,7 @@
 - **DNS** وسجل **A Record**.
 - أول أوامر **CLI**، وفكرة **STP**.
 
-📘 [ملخص مصوّر لكل المفاهيم (PDF)](./Module-01-Summary.pdf)
+📘 [ملخص مصوّر لكل المفاهيم (PDF)](./Summary.pdf)
 
 ## الأنشطة
 
@@ -40,7 +40,7 @@
 - **DNS** and the **A Record**
 - First **CLI** commands, and the idea of **STP**
 
-📘 [Illustrated summary of all concepts (PDF)](./Module-01-Summary.pdf)
+📘 [Illustrated summary of all concepts (PDF)](./Summary.pdf)
 
 ## Activities
 
