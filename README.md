@@ -37,7 +37,7 @@
 | المجموعة | المفاهيم | الحالة |
 |---|---|---|
 | [الأساسيات](./Getting-Started-with-Packet-Tracer) | DHCP · DNS · WPA2 · CLI · STP | ✅ 4 أنشطة |
-| أساسيات الشبكات | قريباً | 🔜 |
+
 
 💬 وجدت خطأ أو عندك اقتراح؟ افتح **Issue**.
 
@@ -66,6 +66,6 @@ After finishing Cisco's **Getting Started with Packet Tracer** course, I wanted 
 | Collection | Concepts | Status |
 |---|---|---|
 | [Fundamentals](./Getting-Started-with-Packet-Tracer) | DHCP · DNS · WPA2 · CLI · STP | ✅ 4 activities |
-| Networking Basics | Coming soon | 🔜 |
+
 
 💬 Found a mistake or have a suggestion? Open an **Issue**.
